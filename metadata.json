@@ -1,0 +1,8 @@
+{
+  "name": "LocalShop - Nearby Discovery",
+  "description": "An MVP for discovering local shops and browsing products with a clean, WhatsApp-style interface. Supports both Consumer and Shopkeeper roles.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
